@@ -33,4 +33,4 @@ from jnius import autoclass
 Bla = autoclass('pacakagename.targetClass')
 ```
 更多文档可以参考：http://pyjnius.readthedocs.org/en/latest/api.html  
-最终试验结果使用Pyjnius可以正常调用自己编写的helloworld类。
+最终试验结果使用Pyjnius可以正常调用自己编写的helloworld类(包括导出jar包实验)。
